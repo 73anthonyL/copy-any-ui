@@ -79,7 +79,7 @@
     },
     "theme": {
       "font-sans": "\"Source Serif 4 Variable\", ui-serif, Georgia, serif",
-      "font-heading": "\"Playfair Display Variable\", ui-serif, Georgia, serif",
+      "font-heading": "\"Playfair Display Variable\", ui-sans-serif, system-ui, sans-serif",
       "font-mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
       "default-transition-duration": "420ms",
       "default-transition-timing-function": "cubic-bezier(0.22, 1, 0.36, 1)",
@@ -96,7 +96,7 @@
     "@import \"@fontsource/ibm-plex-mono/600.css\"": {},
     "html:root": {
       "--font-sans": "\"Source Serif 4 Variable\", ui-serif, Georgia, serif",
-      "--font-heading": "\"Playfair Display Variable\", ui-serif, Georgia, serif",
+      "--font-heading": "\"Playfair Display Variable\", ui-sans-serif, system-ui, sans-serif",
       "--font-mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
     },
     "@layer base": {

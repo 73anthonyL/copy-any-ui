@@ -79,7 +79,7 @@
     },
     "theme": {
       "font-sans": "\"Schibsted Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
-      "font-heading": "Gloock, ui-serif, Georgia, serif",
+      "font-heading": "Gloock, ui-sans-serif, system-ui, sans-serif",
       "font-mono": "\"Martian Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace",
       "default-transition-duration": "520ms",
       "default-transition-timing-function": "cubic-bezier(0.2, 0.8, 0.2, 1)",
@@ -94,7 +94,7 @@
     "@import \"@fontsource-variable/martian-mono\"": {},
     "html:root": {
       "--font-sans": "\"Schibsted Grotesk Variable\", ui-sans-serif, system-ui, sans-serif",
-      "--font-heading": "Gloock, ui-serif, Georgia, serif",
+      "--font-heading": "Gloock, ui-sans-serif, system-ui, sans-serif",
       "--font-mono": "\"Martian Mono Variable\", ui-monospace, SFMono-Regular, Menlo, monospace"
     },
     "@layer base": {
